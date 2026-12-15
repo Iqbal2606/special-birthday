@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Trishna 🌷🍫</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+:root {
+    --pink: #ff69a6;
+    --lightpink: #ffb4d2;
+    --purple: #210d36;
+    --gold: #ffd58c;
+    --kitkat-red: #c8102e;
+    --kitkat-dark: #4a171b;
+    --kitkat-cream: #fff0df;
+    --chocolate: #4b241d;
+}
+
+body {
+    background: #100719;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(circle at 15% 18%,#6b2030 0%,transparent 38%),
+      radial-gradient(circle at 85% 78%,#54251f 0%,transparent 42%),
+      linear-gradient(135deg,#180910,#321018,#1b0c12);
+    z-index: -2;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    color: white;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .2; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.3); }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff69a6; }
+    to { text-shadow: 0 0 35px #ff1686,0 0 65px #ff69a6; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* PASSWORD SCREEN */
+
+#lockScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: radial-gradient(circle at top,#542052,#170b25 70%);
+    transition: 1s;
+}
+
+.lock-box {
+    max-width: 440px;
+    width: 100%;
+    padding: 45px 30px;
+    text-align: center;
+    border: 1px solid #ff7caf;
+    border-radius: 25px;
+    background: #ffffff0c;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 50px #ff368b30,
+                inset 0 0 30px #ff9ac51a;
+    animation: fadeIn 1.5s;
+}
+
+.lock-flower {
+    font-size: 65px;
+    animation: float 3s infinite;
+}
+
+.lock-box h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    color: var(--lightpink);
+    text-shadow: 0 0 20px #ff4b9b;
+    margin: 12px 0;
+}
+
+.lock-box p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    line-height: 2;
+    color: #f5c9dd;
+}
+
+#password {
+    width: 100%;
+    margin: 25px 0 15px;
+    padding: 15px;
+    border: 1px solid #ff7caf;
+    outline: none;
+    border-radius: 40px;
+    background: #ffffff12;
+    color: white;
+    text-align: center;
+    font-size: 23px;
+    letter-spacing: 12px;
+}
+
+#password::placeholder {
+    color: #d6a4c0;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 14px 30px;
+    border: 1px solid #ffb0d1;
+    border-radius: 40px;
+    background: linear-gradient(120deg,#e72e83,#a92e91);
+    color: white;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #ed3c91a0;
+    transition: .4s;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 40px #ff3e9c;
+}
+
+#error {
+    margin-top: 15px;
+    color: #ffb0d1;
+    font-size: 12px;
+}
+
+/* KITKAT DESIGN */
+
+.kitkat-ribbon {
+    display: inline-block;
+    margin: 12px auto;
+    padding: 9px 22px;
+    border: 2px solid #fff0df;
+    border-radius: 8px;
+    background: linear-gradient(135deg,#e31837,#9f0c25);
+    color: #fff8ed;
+    font-weight: 700;
+    letter-spacing: 3px;
+    box-shadow: 0 7px 0 #68101f, 0 12px 25px #0006;
+    transform: rotate(-2deg);
+}
+
+.kitkat-note {
+    max-width: 720px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 1px solid #e9a2a8;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#fff0df,#f5d6ca);
+    color: #54251f;
+    box-shadow: 0 12px 35px #0004;
+}
+
+.kitkat-note h3 {
+    color: #b20d2b;
+    font-family: 'Playfair Display',serif;
+    margin-bottom: 10px;
+}
+
+.kitkat-break {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 25px auto;
+    color: #ffd7df;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.kitkat-break span {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #c8102e;
+    border: 2px solid #fff0df;
+    border-radius: 7px;
+    box-shadow: 0 5px 0 #64101f;
+}
+
+/* MAIN WEBSITE */
+
+#mainWebsite {
+    display: none;
+    animation: fadeIn 2s;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 7%;
+    background: #210b12ed;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #d52b43aa;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #ffd0d7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fbd6e7;
+    font-size: 12px;
+    margin-left: 20px;
+    transition: .3s;
+}
+
+nav a:hover { color: var(--pink); }
+
+/* HERO */
+
+.hero {
+    min-height: 95vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-label {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(75px,13vw,145px);
+    color: #ff9bc5;
+    margin: 20px 0;
+    animation: glow 3s infinite alternate;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px,4vw,32px);
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    margin-top: 25px;
+    color: #eac5d9;
+    line-height: 2;
+    font-size: 13px;
+}
+
+.hero-flowers {
+    font-size: clamp(40px,7vw,75px);
+    margin: 25px 0;
+    animation: float 4s infinite;
+}
+
+.hero .btn { margin-top: 30px; }
+
+.hero-heart {
+    position: absolute;
+    font-size: 30px;
+    color: #ff6da8;
+    animation: float 4s infinite;
+}
+
+.heart1 { left: 10%; top: 30%; }
+.heart2 { right: 12%; top: 45%; }
+.heart3 { left: 20%; bottom: 15%; }
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    color: #ff9bc5;
+    font-size: clamp(48px,8vw,75px);
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px #ff398b70;
+}
+
+.subtitle {
+    color: #d8b5cb;
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+/* BIRTHDAY */
+
+.birthday {
+    background: linear-gradient(180deg,#210d36,#32102d);
+}
+
+.card {
+    max-width: 750px;
+    margin: 40px auto 0;
+    padding: 45px 30px;
+    border: 1px solid #ff82b8;
+    border-radius: 25px;
+    background: linear-gradient(145deg,#ffffff12,#ffffff05);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 35px #ff438b20;
+}
+
+.card .cake {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffc0d9;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 2.2;
+    color: #f2d7e6;
+}
+
+/* TULIP GARDEN */
+
+.garden {
+    background: radial-gradient(circle at center,#3d1746,#160a23);
+}
+
+.flower-grid {
+    max-width: 900px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 20px;
+}
+
+.flower-card {
+    padding: 30px 15px;
+    border: 1px solid #ff83b74d;
+    border-radius: 22px;
+    background: #ffffff0a;
+    transition: .5s;
+}
+
+.flower-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 30px #ff5b9d50;
+    background: #ff6ca518;
+}
+
+.flower-card span {
+    font-size: 65px;
+    display: block;
+    animation: float 4s infinite;
+}
+
+.flower-card h3 {
+    margin-top: 15px;
+    color: #ffb5d2;
+    font-family: 'Playfair Display',serif;
+}
+
+/* MEMORY GALLERY */
+
+.memory-gallery {
+    max-width: 1050px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.memory-card {
+    padding: 12px;
+    border-radius: 18px;
+    background: linear-gradient(145deg,#fff0df,#f5d6ca);
+    border: 2px solid #d52b43;
+    box-shadow: 0 12px 30px #0004;
+    color: #54251f;
+    transition: .35s;
+}
+
+.memory-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+}
+
+.memory-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #ead0c7;
+}
+
+.memory-card p {
+    padding: 12px 5px 5px;
+    font-family: 'Playfair Display',serif;
+    font-size: 15px;
+}
+
+.memory-tip {
+    max-width: 760px;
+    margin: 22px auto 0;
+    color: #f7dce0;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* LETTER */
+
+.letter {
+    background: linear-gradient(140deg,#1e0c2d,#36132e);
+}
+
+.letter-paper {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 40px 30px;
+    background: linear-gradient(145deg,#fff2f6,#f8dce9);
+    color: #71334e;
+    border-radius: 12px;
+    box-shadow: 0 0 45px #ff69a630;
+    position: relative;
+    text-align: left;
+}
+
+.letter-paper h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: #bd3976;
+    margin-bottom: 20px;
+}
+
+#letterText {
+    width: 100%;
+    min-height: 200px;
+    padding: 15px;
+    border: 1px dashed #d987aa;
+    border-radius: 10px;
+    outline: none;
+    background: #ffffff8c;
+    color: #71334e;
+    font-family: 'Poppins',sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    resize: vertical;
+}
+
+#letterText::placeholder { color: #bc7897; }
+
+.letter-paper .sign {
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+    text-align: right;
+    margin-top: 20px;
+    color: #b73972;
+}
+
+/* GIFT */
+
+.gift {
+    background: radial-gradient(circle,#3e1747,#170a22);
+}
+
+.gift-box {
+    max-width: 600px;
+    padding: 45px 25px;
+    margin: 35px auto;
+    border: 1px solid #ff8ab9;
+    border-radius: 25px;
+    background: #ffffff0a;
+    box-shadow: 0 0 40px #ff4b9c20;
+}
+
+.gift-icon {
+    font-size: 100px;
+    cursor: pointer;
+    display: inline-block;
+    transition: .5s;
+    animation: float 3s infinite;
+}
+
+.gift-icon:hover {
+    transform: scale(1.2) rotate(10deg);
+}
+
+#giftMessage {
+    display: none;
+    margin-top: 30px;
+    animation: fadeIn 1.5s;
+}
+
+#giftMessage h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #ff9fc7;
+    margin-bottom: 20px;
+}
+
+#giftMessage p {
+    color: #f9d9e9;
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* FINAL */
+
+.final {
+    min-height: 75vh;
+    background: linear-gradient(135deg,#35102e,#170b25);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.final h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px,10vw,100px);
+    color: #ff9bc5;
+    animation: glow 3s infinite alternate;
+}
+
+.final p {
+    color: #f5cfe0;
+    line-height: 2.2;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #100719;
+    color: #e9a5c4;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* FLOATING PETALS */
+
+.petal {
+    position: fixed;
+    top: -40px;
+    z-index: 200;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@media(max-width:650px) {
+    nav { padding: 15px; }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 10px;
+    }
+
+    .logo { font-size: 25px; }
+
+    section { padding: 70px 18px; }
+
+    .card { padding: 30px 20px; }
+
+    .letter-paper { padding: 25px 18px; }
+
+    .memory-card img { height: 200px; }
+
+    .kitkat-ribbon { font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="lockScreen">
+    <div class="lock-box">
+
+        <div class="lock-flower">🌷🍫</div>
+
+        <div class="kitkat-ribbon">
+            HAVE A BREAK, HAVE A KITKAT
+        </div>
+
+        <p>A SPECIAL BIRTHDAY GIFT</p>
+
+        <h1>For Trishna ♡</h1>
+
+        <p>
+            Some gifts are not wrapped in a box,
+            <br>
+            They are hidden in love...
+            <br>
+            Enter your secret password.
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            maxlength="4"
+            inputmode="numeric"
+            placeholder="4 DIGITS"
+            onkeydown="if(event.key==='Enter') unlock()"
+        >
+
+        <br>
+
+        <button class="btn" onclick="unlock()">
+            UNLOCK MY GIFT ♡
+        </button>
+
+        <div id="error"></div>
+
+        <p style="margin-top:25px;font-size:10px">
+            MADE WITH ❤️ FOR TRISHNA
+        </p>
+
+    </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="mainWebsite">
+
+<nav>
+    <div class="logo">Trishna ♡</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#birthday">My Wishes</a>
+        <a href="#garden">Garden</a>
+        <a href="#memories">Memories</a>
+        <a href="#gift">Surprise</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-heart heart1">♡</div>
+    <div class="hero-heart heart2">♡</div>
+    <div class="hero-heart heart3">♡</div>
+
+    <p class="hero-label">
+        A WORLD CREATED JUST FOR YOU
+    </p>
+
+    <div class="hero-flowers">
+        🌷 🌷 🌷
+    </div>
+
+    <div class="kitkat-ribbon">
+        A LITTLE SWEETNESS, JUST FOR YOU 🍫
+    </div>
+
+    <h1>Happy Birthday</h1>
+
+    <h2>My Beautiful TRISHNA ♡</h2>
+
+    <p>
+        Today is not just another day...
+        <br>
+        It's the day the world celebrates YOU.
+    </p>
+
+    <button class="btn"
+    onclick="document.getElementById('birthday').scrollIntoView({behavior:'smooth'})">
+        ENTER YOUR DREAM WORLD ↓
+    </button>
+
+</section>
+
+<!-- BIRTHDAY WISHES -->
+
+<section class="birthday" id="birthday">
+
+    <h1 class="section-title">A Special Day</h1>
+
+    <p class="subtitle">
+        A beautiful celebration for a beautiful soul.
+    </p>
+
+    <div class="card">
+
+        <div class="cake">🎂</div>
+
+        <h2>Happy Birthday, TRISHNA!</h2>
+
+        <p>
+
+        <h3>HAPPIEST BIRTHDAY TO MY LITTLE CUTE PRINCESS OF MY HEART</h3>
+        
+        <br><br>
+Ami allah r kase dua kori tmr sst exm jate sobse bhalo jai allah humma amin 🤲🏻🛐.
+        <br><br>
+
+        On this beautiful day, I wish you endless happiness,
+        unlimited smiles and a lifetime full of beautiful memories.
+
+        <br><br>
+
+        May every dream you have come true.
+        May every morning bring you a new reason to smile.
+
+        <br><br>
+
+        Just like tulips make a garden beautiful,
+        you make this world a little more beautiful.
+
+        <br><br>
+
+        Tmr ai birthday ta ami onk special bhabe feel koraite chai jateh tmr mone thake je amr laiga amon akjon ase je amr laiga pgl pora je amr ai din da re onk special banaise. MONU ami akta kotha koi ami kono din efforts komaitam na even ki efforts aro barbo karon tmr a oi tuh efforts demo na hoile kare demo kou.🤌🏻🥹🫶🏻🥺🫂🧿💟🛐
+
+        <br><br>
+
+        Pata hai meri life ki sabse beutiful chizz tum ho🤌🏻🥹🫶🏻Main khud ko bahut lucky maanta hu ki tum meri life me ho...🛐💋💕Tum sirf meri favourite person nahi ho. tum meri sukoon.🧕🏻🫂🥹🫶🏻meri smile aur meri har dua ho.....🤲🏻🛐🤌🏻
+
+        Tumhare bina sab kuch adhura lagta hai ...main promise karta hu ki chahe kitni bhi problem aa jaye....main kabhi tumhara sath nahi chhodung
+
+        Tumhari respect. tumhari happiness aur tumhari smile hamesha meri first priority rahegi....🫶🏻🛐🥹🫂🧕🏻💋🪬🧿
+
+        <br><br>
+
+        Tumare ami onk miss kortasi monu but tmr o kono dosh nai tmi ki korba manos aise ami bujdasi situation da tmr but tao tmr a onk miss kortasi 🥺🫂🧿💟🛐
+
+        <br><br>
+
+        To My Favorite Person 💖🌍
+
+        Among all the people I have ever met in my life, you are the most special one 🥹❤️. Meeting you was not just a moment for me — it felt like destiny ✨💫.
+
+        Your smile 😊 lights up my darkest days 🌙, your voice 🎶 brings peace to my heart 💓, and your presence 🤗 makes everything feel better 🌸🌈. Before you came into my life, I never knew someone could become my happiness, my comfort, and my safe place all at once 🫶💞.
+
+        Thank you for every little thing 💕 — for your care 🤍, your patience 🌹, your support 💪❤️, and the beautiful memories we share 📸✨. You make my world brighter ☀️ and my heart fuller 💘.
+
+        No matter how much time passes ⏳, I want you to remember this forever 🥰👇
+
+        You are my favorite person 🌹❤️
+        My biggest blessing 🙏💖
+        My sweetest smile 😊💕
+        And the most beautiful part of my life 🌍💞
+
+        I love you more than words can ever explain 💌💘✨.
+        Forever and always… just you and me 💑❤️♾️ 🌹✨💖.
+
+        <br><br>
+
+        Monu ami jani na ami tmr a koto tok bhalo pai but ami aida koite parom je ami amr life a tmr a jamne bhalo paitasi amne kao re na paisi tmi amr a life a ao on ar pore ami amr life onk kiso chang korsi jaidi karon tmi tmi na hoituh ba adi thik hoilo hoile tmi ao on a adi thik hoise 🤌🏻🫂🛐tmi amr a amon akjon special manos hoiso jare ami amr amr maa moto ador kori ami pari tmr loge te dore thaktam tmr a jokhon oi hug kortam jai mone koira Jai je aske hug korle minimum 10 to 15 min but amon jaga te hug kori 1min ar te basi koron jai na manos aiya pore ki komo kou ami tuh pari na amr feel kore tmr loge sara din thaktm tmr matha da tipa ditm tmr paa di tipa ditam tmr a amr boke aglaiya raktm but 🫂🤌🏻🪬tmr a jokhon ono kao dore amr onk onk jealous feel hoi but ami kichu koi na karon tmr o akta independence ase ami jani tmi amr laiga onk loyal aliga kichu koi na but jokhon amr feel hoi je aktu badi hoitase tokhon ami mana koira dei na je kotha koi o na ba block koira dou ami chai na tmr Kosto dok ami asi amr dok tao jate tmr a na dei 🥺💟💕tmi amne oi onk pain soijo koro ar koto korta jokhon periods aiye tmr te basi tuh ami kosto te thaki matha te akta tension thake isshh akhon jani betha ase ni aliga ami tmr a sob somai aglaiya raktm chai karon onk pain soijo koro onk somai tuh tmi video cll tmr chok diya jol aiya pore but tao ami jigaile kou betha nai but ami jani monu ami jemon lage tmr loge soully connect hoiya roise tmi aktu kosto te thakle amr kosto lage onk 🫂🤌🏻🛐♾️🧿🫀 ami tmr a always sorry koiteh raji asi jodi o amr bhol na thake tao ami sorry komo but tao tmi amr loge kono din rak koiro na ami tmr laiga jetuh oi boro note leikha lao na tmr laiga onk onk kom tmi jetuh tok deserve koro ami kono din ditam partam na but I will try my level best to give the efforts 🤌🏻🥹 to make you smiled and happy 😗😃you are the one whom I can talk with out hesitation because I am fully comfortable with and you make me feel comfortable talking to you😚💕❤️🧿
+
+        <br><br>
+
+        I am you bf only you make me feel that you are the one whom I can choose as a perfect life partner but some the reason ar there which will come but if you trust me and loved at last then I can see that will be for each other in future only the thing is to trust on me 🤌🏻😗🫀tmr loge je din ami rls a gasi oidin da ami kono din bholtam na aida kono din bholon ar moto o na 💕🫀🪬amrar rls a onk nazar lagbo onk ups and downs aibo aidi don jon mila par korte hoibo ar basi basi koira bhalobaste hoibo ami try korom amr jaan diya laon ar laiga tmr a bhalo pa on ar laiga 🧕🏻🫶🏻🤲🏻jano ami tmr a sob somai Allah kase chai jate i future a amra ak loge thakte pari... Tmr loge amr onk memories hoise ai 4 month a onk bolte onk jaidi ami kono din kolpona o korte parsi na tmr a ak ak ta kiss tmr smell daa amr sweater a akon o ase tar pore tmr hug tmr hasi tmr chok adi🧿🪬 unexplainable in words 💕🫀🧕🏻🧿🪬🤲🏻🫶🏻♾️🛐🫂💟🥹🤌🏻💋🌷.
+
+        <br><br>
+
+        <h4>
+        Monu ami tmr a prothome tmr a onk kosto dise ami onk guillty ai bhool di laiga. But i promise you that i will love you 1000x that i have hurt you. I love you monuu more than me and my life if i gave my life for you than also i can't love you that how the way you love me from the first to till now, but i hurt you some time and make you unhappy sorry for that reason💕🫀🧕🏻🧿🪬🤲🏻🫶🏻♾️🛐🫂💟🥹🤌🏻💋🌷.
+        </h4>
+          <br><br>
+Tumi Amar kolija🫀❣️
+
+Tumi Amar moyna🐦‍⬛✨
+
+Tumi Amar rajkonna👰🏻‍♂️💗
+
+Tumi Amar misti🤍💌
+
+Tumi Amar jaanu🧕🏻🫶🏻
+
+Tumi Amar shona pakhi🕊️🫂
+
+Tumi Amar princess🫣🧕🏻
+
+Tumi Amar cutie🧕🏻🕊️🫶🏻
+
+Tumi Amar pagli🫠🫣
+
+Tumi Amar lokkhi🧕🏻❤️
+
+Tumi Amar chand🌝🌛
+
+Tumi Amar pori💞💖🧚‍♀️
+
+Tumi Amar shopno💭🫶🏻❤️
+
+Tumi Amar maya🧕🏻🕊️🌍
+
+Tumi Amar mishti bou🧕🏻👰🏻‍♂️💖
+
+Tumi Amar monpakhi❤️🕊️🫶🏻🫣
+
+Tumi Amar heartbeat🤲🏻🛐💗
+
+Tumi Amar shanti💌👰🏻‍♂️💗
+
+Tumi Amar 🌷 💗
+
+Tumi Amar princess baby🧕🏻👰🏻‍♂️🫶🏻
+
+Tumi Amar happiness😚🥹🫠
+
+Tumi Amar valobasha🥰🫀❣️
+
+Tumi Amar bestie🧕🏻🫣🕊️🤲🏻
+
+Tumi Amar puro prithibi🌍❤️
+
+Tumi Amar forever♾️💟
+
+Tumi Amar sobkichu🤲🏻🛐
+
+Tumi Amar Monu🧕🏻🫣🕊️🤲🏻
+
+Tumi Amar chonnu😚🥹🫠
+
+Tumi Amar bou🤲🏻🛐💗♾️💟😚🥹🫠
+
+Tumi Amar maar bou maa🫣🕊️🤲🏻
+
+Tumi Amar babur bou maa🫣🕊️🤲🏻
+
+Tumi Amar bhai bhabhi🫣🕊️🤲🏻
+
+Tumi Amar iqrar maa 💌👰🏻‍♂️💗
+
+Tumi Amar sob kiso 🤲🏻🛐
+
+Tumi Amar life 🌍❤️
+
+Tumi Amar love 🤲🏻🛐💗
+
+Tumi Amar everything♾️💟
+           <br><br> 
+Ami tmr a onk somai amon kosto dei kinto amr intension thake a na tmr a kosto dite karon tmi amr akta choto bby tmr a ami amr ikrar moto dekhi ami ki chamo amr amr maiya chok diya aituh demo kono din o na same tmr chok a ami kono din jol dektam chai na but ami amon amon kotha koi jaidi tmr a onk heart kore but monu tmi a bhool buijo na ami tmr bhalo laiga koi. Tmr kiso mana korle amr kharap lage but akon ar ai society tir deki deikha tmr a mana kori ami o chai tmi indepence bhabe thako  but onk jinis a na kori karon ami jani ai society bapare je ki bhabe dekbo laiga na kori na hoile tmr a jinis ar laiga na korlam na hoile even ki kono din o na.🫣🧿💕❤️😭
+         <br><br>
+Monu amr a akta wish sodu tmr kase kono din o mon kharap koiro na ar korle tmr babai re kase sobair age koiba, kono din kono kiso lokaiba na bapai abr babai kharap paile pak tao o tmi babai re koiba. Tmr mon thik koron ar daituh babair abr jamne oi hok babi thik korbo tmr mon 🤲🏻🛐💗.
+        <br><br>
+Monu amr ai wish ta poron koiro tmr ai din da te tmi akta noton korti porba ar ami je akta cahin da disi aida poiro ar kaner jinis ti o poiro poira amr a koi akta photo deo se dektam ami🤲🏻🛐.
+          <br><br>
+Tmr chok gola pora gun , tmr  lip gola akdom rose ae petals ar moto, jokhon tmi hasi dou iss iam tuh fidda in you smile, tmr chol golaa uffff Tmr ak akta jinnis ami kono din words diya explain korte partam na. 
+         <br><br>
+I WANT THAT AFTER SEEING THIS WHOLE PARAGRAPH YOU SHOULD FEEL THAT HOW MUCH YOU MEAN TO MEE. I CAN'T EVEN THINK LIVING WITHOUT YOU. YOU ARE VERY SPECICAL TO ME. I AM VERY LUCKY TO HAVE U IN MY LIFE 
+         <br><br>
+HAPPIEIST BIRTHDAY MY DEAR MONU MANY MANY HAPPY RETURNS OF THE DAY ALLAH BLESS YOU AND MAKE YOU HAPPY AND I AM ALWAYS WITH YOU MY DEAR LITTE BBY DON'T WORRY YOUR BABAI IS ALWAYS WITH YOU.ENJOY YOUR DAY HAPPLY AND HEALTHLY.
+       <br><br> 
+
+        Keep smiling, keep shining and keep blooming. 🌷
+
+        </p>
+
+        <div style="font-size:35px;margin-top:25px">
+            💗 🌸 💗
+        </div>
+
+    </div>
+</section>
+
+<!-- TULIP GARDEN -->
+
+<section class="garden" id="garden">
+
+    <h1 class="section-title">
+        Your Little Tulip Garden
+    </h1>
+
+    <p class="subtitle">
+        Every flower in this garden reminds me of something beautiful.
+    </p>
+
+    <div class="flower-grid">
+
+        <div class="flower-card">
+            <span>🌷</span>
+            <h3>Happiness</h3>
+        </div>
+
+        <div class="flower-card">
+            <span>🌷</span>
+            <h3>Love</h3>
+        </div>
+
+        <div class="flower-card">
+            <span>🌷</span>
+            <h3>Forever</h3>
+        </div>
+
+        <div class="flower-card">
+            <span>🌷</span>
+            <h3>Beautiful</h3>
+        </div>
+
+    </div>
+
+    <p style="font-family:'Great Vibes';font-size:35px;color:#ffacd0">
+        A thousand tulips for my favourite person. ❤️
+    </p>
+
+</section>
+
+<!-- OUR MEMORIES -->
+
+<section class="memories" id="memories"
+style="background:linear-gradient(145deg,#2b1019,#4b1b24)">
+
+    <h1 class="section-title">Our Little Memory Lane</h1>
+
+    <p class="subtitle">
+        Every picture holds a moment; every moment is sweeter with you. 🌷
+    </p>
+
+    <div class="kitkat-break">
+        <span>KIT</span>
+        <span>KAT</span>
+        🍫 🌷
+    </div>
+
+    <div class="kitkat-note">
+        <h3>Sweet moments, sweeter memories ❤️</h3>
+
+        <p>
+            Like sharing a KitKat, I wish we could pause time
+            and keep every little moment together.
+            These memories are my favourite kind of treasure.
+        </p>
+    </div>
+
+    <div class="memory-gallery">
+
+        <div class="memory-card">
+            <img src="memories/photo1.jpg"
+            alt="Our first favourite memory">
+            <p>Our favourite moment 🌷</p>
+        </div>
+
+        <div class="memory-card">
+            <img src="memories/photo2.jpg"
+            alt="A happy moment together">
+            <p>Your smile, my favourite view ❤️</p>
+        </div>
+
+        <div class="memory-card">
+            <img src="memories/photo3.jpg"
+            alt="A special memory together">
+            <p>A moment I want to keep forever 🫂</p>
+        </div>
+
+        <div class="memory-card">
+            <img src="memories/photo4.jpg"
+            alt="A fun memory together">
+            <p>Our little world ✨</p>
+        </div>
+
+        <div class="memory-card">
+            <img src="memories/photo5.jpg"
+            alt="A beautiful memory together">
+            <p>Sweet like our KitKat moments 🍫</p>
+        </div>
+
+        <div class="memory-card">
+            <img src="memories/photo6.jpg"
+            alt="Another special memory together">
+            <p>More memories to make… ♾️</p>
+        </div>
+
+    </div>
+
+    <p class="memory-tip">
+        Add your real pictures in a folder named memories
+        beside this HTML file.
+        Name them photo1.jpg through photo6.jpg.
+    </p>
+
+</section>
+
+<!-- PERSONAL LETTER -->
+
+<section class="letter" id="letter">
+
+    <h1 class="section-title">A Letter For You</h1>
+
+    <p class="subtitle">
+        Some feelings deserve more than just a birthday wish.
+    </p>
+
+</section>
+
+<!-- SURPRISE GIFT -->
+
+<section class="gift" id="gift">
+
+    <h1 class="section-title">One Last Surprise</h1>
+
+    <p class="subtitle">
+        There is something special waiting for you.
+    </p>
+
+    <div class="gift-box">
+
+        <div class="gift-icon" onclick="openGift()">
+            🎁
+        </div>
+
+        <h3 style="color:#ffc1da;margin-top:20px">
+            A Little Gift From My Heart
+        </h3>
+
+        <p style="font-size:12px;color:#dfb6cf;margin-top:12px">
+            Tap the gift box to open your surprise.
+        </p>
+
+        <button class="btn" onclick="openGift()">
+            OPEN YOUR GIFT ♡
+        </button>
+
+        <div id="giftMessage">
+
+            <h2>For You, Trishna! ❤️</h2>
+
+            <p>
+                You are one of a kind.
+
+                <br><br>
+
+                Never stop smiling.
+                Never stop dreaming.
+                Never stop being the wonderful person you are.
+
+                <br><br>
+
+                You deserve all the happiness in this world.
+
+                <br><br>
+
+                Happy Birthday, Beautiful!
+
+                <br><br>
+
+                🌷 FOREVER SPECIAL 🌷
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL SCREEN -->
+
+<section class="final">
+
+    <div style="font-size:60px;margin-bottom:25px">
+        🌷🍫
+    </div>
+
+    <div class="kitkat-ribbon">
+        YOU ARE MY SWEETEST BREAK
+    </div>
+
+    <h1>Keep Blooming</h1>
+
+    <h2 style="font-family:'Playfair Display';font-weight:400;color:#ffd0e2">
+        Just Like A Tulip
+    </h2>
+
+    <p>
+        Happy Birthday, TRISHNA.
+
+        <br>
+
+        May your life always be filled with
+        love, laughter and beautiful moments.
+
+        <br><br>
+
+        This little world was made just for you. ❤️
+    </p>
+
+    <div style="font-size:40px;margin-top:30px">
+        💗 🌷 💗
+    </div>
+
+</section>
+
+<footer>
+    MADE WITH LOVE, JUST FOR TRISHNA ♡
+    <br><br>
+    ONE DAY. ONE SPECIAL PERSON. ENDLESS MEMORIES.
+</footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// CREATE STARS
+
+const starContainer = document.getElementById("stars");
+
+for(let i=0; i<100; i++) {
+
+    let star = document.createElement("div");
+
+    star.className = "star";
+    star.innerHTML = "✦";
+
+    star.style.left = Math.random()*100 + "%";
+    star.style.top = Math.random()*100 + "%";
+
+    star.style.fontSize = (5+Math.random()*10) + "px";
+
+    star.style.animationDelay = Math.random()*4 + "s";
+
+    starContainer.appendChild(star);
+
+}
+
+// PASSWORD UNLOCK
+
+function unlock() {
+
+    const pass = document.getElementById("password").value;
+
+    if(pass === "0408") {
+
+        document.getElementById("lockScreen").style.opacity = "0";
+
+        setTimeout(() => {
+
+            document.getElementById("lockScreen").style.display = "none";
+
+            document.getElementById("mainWebsite").style.display = "block";
+
+            window.scrollTo(0,0);
+
+            startPetals();
+
+        },1000);
+
+    } else {
+
+        document.getElementById("error").innerText =
+        "Wrong password! Try again, beautiful. 💗";
+
+        document.getElementById("password").value = "";
+
+    }
+
+}
+
+// OPEN GIFT
+
+function openGift() {
+
+    const message = document.getElementById("giftMessage");
+
+    if(message.style.display === "block") return;
+
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+    for(let i=0;i<30;i++) {
+
+        setTimeout(createPetal,i*60);
+
+    }
+
+}
+
+// FLOATING FLOWER PETALS
+
+function createPetal() {
+
+    const petal = document.createElement("div");
+
+    petal.className = "petal";
+
+    const flowers = ["🌸","🌷","💗","✨","🌺"];
+
+    petal.innerHTML =
+    flowers[Math.floor(Math.random()*flowers.length)];
+
+    petal.style.left = Math.random()*100 + "vw";
+
+    petal.style.fontSize =
+    (15+Math.random()*20) + "px";
+
+    petal.style.animationDuration =
+    (5+Math.random()*6) + "s";
+
+    document.body.appendChild(petal);
+
+    setTimeout(() => petal.remove(),11000);
+
+}
+
+// START PETALS
+
+function startPetals() {
+
+    if(window.petalsStarted) return;
+
+    window.petalsStarted = true;
+
+    setInterval(createPetal,500);
+
+}
+
+</script>
+
+</body>
+</html>
