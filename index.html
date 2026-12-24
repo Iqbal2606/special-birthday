@@ -457,6 +457,20 @@ section {
     border-radius: 12px;
     background: #ead0c7;
 }
+.video-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px pink;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+}
 
 .memory-card p {
     padding: 12px 5px 5px;
@@ -1019,7 +1033,13 @@ style="background:linear-gradient(145deg,#2b1019,#4b1b24)">
             alt="A fun memory together">
             <p>Our little world ✨</p>
     </div>
-     <video controls src="1000219042%20(1).mp4" width="100%" height="auto"></video>
+     <div class="video-container">
+    <video controls playsinline preload="metadata">
+        <source src="./1000219042%20(1).mp4"
+                type="video/mp4">
+        Your browser does not support video.
+    </video>
+</div>
 </section>
 
 <!-- PERSONAL LETTER -->
