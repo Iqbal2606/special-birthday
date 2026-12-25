@@ -1,4 +1,4 @@
-]<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -651,7 +651,45 @@ footer {
 </head>
 
 <body>
+<!-- BACKGROUND BIRTHDAY MUSIC -->
+<audio id="birthdayMusic" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
 
+<!-- MUSIC MUTE / UNMUTE BUTTON -->
+<button id="musicToggle" onclick="toggleMusic()" style="
+    display:none;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:9999;
+    background:linear-gradient(120deg,#e72e83,#a92e91);
+    color:white;
+    border:1px solid #ffb0d1;
+    padding:12px 18px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:14px;
+    box-shadow:0 0 20px #ff69a6;">
+    🔊 Mute Music
+</button>
+
+<!-- FALLBACK PLAYER -->
+<div id="musicFallback" style="
+    display:none;
+    position:fixed;
+    bottom:70px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:9999;
+    background:#210b12ee;
+    padding:12px;
+    border-radius:15px;">
+    <p style="color:#ffd0e2;font-size:12px;">
+        Tap play to start birthday music ♡
+    </p>
+    <audio id="fallbackAudioControls" controls loop></audio>
+</div>
 <div class="stars" id="stars"></div>
 
 <!-- PASSWORD SCREEN -->
@@ -1216,6 +1254,32 @@ function unlock() {
 
     if(pass === "0408") {
 
+
+
+// OPEN GIFT
+
+function unlock() {
+
+    const pass = document.getElementById("password").value;
+
+    if (pass === "0408") {
+
+        const music = document.getElementById("birthdayMusic");
+        const fallback = document.getElementById("musicFallback");
+        const fallbackControls = document.getElementById("fallbackAudioControls");
+        const musicButton = document.getElementById("musicToggle");
+
+        music.volume = 0.7;
+
+        music.play().then(() => {
+            fallback.style.display = "none";
+        }).catch(() => {
+            fallbackControls.src = "song.mp3";
+            fallback.style.display = "block";
+        });
+
+        musicButton.style.display = "block";
+
         document.getElementById("lockScreen").style.opacity = "0";
 
         setTimeout(() => {
@@ -1224,41 +1288,33 @@ function unlock() {
 
             document.getElementById("mainWebsite").style.display = "block";
 
-            window.scrollTo(0,0);
+            window.scrollTo(0, 0);
 
             startPetals();
 
-        },1000);
+        }, 1000);
 
     } else {
 
         document.getElementById("error").innerText =
-        "Wrong password! Try again, beautiful. 💗";
-
-        document.getElementById("password").value = "";
+            "Wrong password! Try again, beautiful. 💗";
 
     }
-
 }
+        function toggleMusic() {
 
-// OPEN GIFT
+    const music = document.getElementById("birthdayMusic");
+    const button = document.getElementById("musicToggle");
 
-function openGift() {
+    if (music.muted) {
 
-    const message = document.getElementById("giftMessage");
+        music.muted = false;
+        button.innerHTML = "🔊 Mute Music";
 
-    if(message.style.display === "block") return;
+    } else {
 
-    message.style.display = "block";
-
-    message.scrollIntoView({
-        behavior:"smooth",
-        block:"center"
-    });
-
-    for(let i=0;i<30;i++) {
-
-        setTimeout(createPetal,i*60);
+        music.muted = true;
+        button.innerHTML = "🔇 Unmute Music";
 
     }
 
