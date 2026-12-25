@@ -724,13 +724,13 @@ footer {
             onkeydown="if(event.key==='Enter') unlock()"
         >
 
-        <br>
+       <br>
 
-        <button class="btn" onclick="unlock()">
-            UNLOCK MY GIFT ♡
-        </button>
+<button class="btn" onclick="unlock()">
+    UNLOCK MY GIFT ♡
+</button>
 
-        <div id="error"></div>
+<div id="error"></div>
 
         <p style="margin-top:25px;font-size:10px">
             MADE WITH ❤️ FOR TRISHNA
@@ -1250,12 +1250,53 @@ for(let i=0; i<100; i++) {
 
 function unlock() {
 
-    const pass = document.getElementById("password").value;
+    const passwordInput = document.getElementById("password");
+    const lockScreen = document.getElementById("lockScreen");
+    const mainWebsite = document.getElementById("mainWebsite");
+    const error = document.getElementById("error");
 
-    if(pass === "0408") {
+    if (!passwordInput || !lockScreen || !mainWebsite) {
+        alert("Website error: Please check the HTML element IDs.");
+        return;
+    }
 
+    const pass = passwordInput.value.trim();
 
+    if (pass === "0408") {
 
+        // PLAY BIRTHDAY MUSIC
+        const music = document.getElementById("birthdayMusic");
+
+        if (music) {
+            music.volume = 0.5;
+            music.play().catch(function() {
+                console.log("Music playback was blocked.");
+            });
+        }
+
+        // UNLOCK WEBSITE
+        lockScreen.style.opacity = "0";
+
+        setTimeout(function() {
+
+            lockScreen.style.display = "none";
+            mainWebsite.style.display = "block";
+
+            window.scrollTo(0, 0);
+
+            if (typeof startPetals === "function") {
+                startPetals();
+            }
+
+        }, 1000);
+
+    } else {
+
+        error.innerText = "Wrong password! Try again, beautiful. 💗";
+        passwordInput.value = "";
+
+    }
+}
 // OPEN GIFT
 
 function unlock() {
