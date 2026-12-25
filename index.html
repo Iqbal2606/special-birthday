@@ -1341,6 +1341,19 @@ function unlock() {
             "Wrong password! Try again, beautiful. 💗";
 
     }
+} 
+    // OPEN GIFT FUNCTION
+
+function openGift() {
+    const giftMessage = document.getElementById("giftMessage");
+
+    if (giftMessage) {
+        giftMessage.style.display = "block";
+        giftMessage.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }
 }
         function toggleMusic() {
 
